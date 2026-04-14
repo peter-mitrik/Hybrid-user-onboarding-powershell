@@ -1,0 +1,26 @@
+# Example: Running the onboarding script
+
+# This example creates a new user in a hybrid environment (AD + Microsoft 365)
+# and assigns groups and license.
+
+.\New-HybridUserOnboarding.ps1 `
+-FirstName "Peter" `
+-LastName "Novak" `
+-SamAccountName "pnovak" `
+-UserPrincipalName "peter.novak@firma.sk" `
+-DisplayName "Peter Novak" `
+-OUPath "OU=Users,DC=firma,DC=local" `
+-Department "IT" `
+-JobTitle "System Administrator" `
+-ManagerUPN "manager@firma.sk" `
+-TemporaryPassword "P@ssw0rd123!" `
+-ADGroups "GG_M365_Users","GG_VPN_Users","GG_IT_Department" `
+-UsageLocation "SK" `
+-LicenseSkuPartNumber "SPE_E3"
+
+
+# Notes:
+# - Make sure Active Directory module is available
+# - Microsoft Graph module must be installed
+# - User must have permissions to create users and assign licenses
+# - Azure AD Connect sync must be configured for hybrid environments

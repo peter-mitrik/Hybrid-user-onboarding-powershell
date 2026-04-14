@@ -1,2 +1,33 @@
-# Hybrid-user-onboarding-powershell
-Hybrid User Onboarding Automation  Built PowerShell automation for user provisioning across Active Directory and Microsoft 365, including group assignment and license management via Microsoft Graph API. Reduced manual effort and improved onboarding consistency. Reduced onboarding time from ~20 minutes to under 5 minutes per user.
+# Hybrid User Onboarding with PowerShell
+
+PowerShell onboarding script for hybrid environments using:
+
+- Active Directory
+- Microsoft Graph
+- Microsoft 365 license assignment
+
+## Features
+
+- Creates user in Active Directory
+- Assigns manager, department, title
+- Adds user to AD groups
+- Waits for Entra ID sync
+- Sets usage location
+- Assigns M365 license
+
+## Technologies
+
+- PowerShell
+- Active Directory module
+- Microsoft Graph PowerShell SDK
+
+## Example use case
+
+Automating the onboarding of new employees in hybrid AD + Microsoft 365 environments.
+
+## Future improvements
+
+- CSV bulk onboarding
+- HTML reporting
+- department-based templates
+- Exchange Online mailbox configuration
