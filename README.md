@@ -1,67 +1,33 @@
-# M365 Security Audit Tool (PowerShell + Microsoft Graph)
+# Hybrid User Onboarding with PowerShell
 
-## Overview
+PowerShell onboarding script for hybrid environments using:
 
-This project provides an automated security audit for Microsoft 365 tenants using PowerShell and Microsoft Graph API.
-
-It helps administrators quickly identify security gaps such as missing Multi-Factor Authentication (MFA) and review Conditional Access configurations.
-
----
-
-## Problem
-
-In many organizations, security checks in Microsoft 365 are performed manually or inconsistently.
-
-Common challenges include:
-- Lack of visibility into users without MFA
-- Limited insight into Conditional Access policies
-- Time-consuming manual audits
-- Inconsistent reporting for compliance and security reviews
-
----
-
-## Solution
-
-This tool automates key security checks by:
-
-- Retrieving all users from Microsoft Entra ID
-- Detecting users without MFA enabled
-- Extracting Conditional Access policy configurations
-- Generating structured CSV reports for further analysis
-
----
+- Active Directory
+- Microsoft Graph
+- Microsoft 365 license assignment
 
 ## Features
 
-- MFA status audit for all users
-- Conditional Access policy overview
-- Automated data collection via Microsoft Graph API
-- CSV report generation
-- Lightweight and easy to run
+- Creates user in Active Directory
+- Assigns manager, department, title
+- Adds user to AD groups
+- Waits for Entra ID sync
+- Sets usage location
+- Assigns M365 license
 
----
-
-## Technologies Used
+## Technologies
 
 - PowerShell
-- Microsoft Graph API
+- Active Directory module
 - Microsoft Graph PowerShell SDK
-- Microsoft Entra ID (Azure AD)
 
----
+## Example use case
 
-## Requirements
+Automating the onboarding of new employees in hybrid AD + Microsoft 365 environments.
 
-- PowerShell 5.1 or PowerShell 7+
-- Microsoft Graph PowerShell SDK
-- Microsoft 365 tenant
-- Required permissions:
-  - User.Read.All
-  - Directory.Read.All
-  - AuditLog.Read.All
-  - Policy.Read.All
+## Future improvements
 
-Install required modules:
-
-```powershell
-Install-Module Microsoft.Graph -Scope CurrentUser
+- CSV bulk onboarding
+- HTML reporting
+- department-based templates
+- Exchange Online mailbox configuration
